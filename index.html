@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>CoolSweet Naaqueny</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <header>
+        <h1>CoolSweet Naaqueny 🍦</h1>
+        <nav>
+            <button id="cartBtn">🛒 Keranjang (<span id="cartCount">0</span>)</button>
+        </nav>
+    </header>
+
+    <!-- Slider Gambar -->
+    <section class="slider">
+        <div class="slides">
+            <img src="https://images.unsplash.com/photo-1608439552631-5b80d387a808?ixlib=rb-4.0.4&auto=format&fit=crop&w=800&q=80" alt="Ice Cream 1" class="slide active"/>
+            <img src="https://images.unsplash.com/photo-1617116656583-3b2f5a6192a0?ixlib=rb-4.0.4&auto=format&fit=crop&w=800&q=80" alt="Ice Cream 2" class="slide"/>
+            <img src="https://images.unsplash.com/photo-1558980664-2b2f3bdb0bfa?ixlib=rb-4.0.4&auto=format&fit=crop&w=800&q=80" alt="Ice Cream 3" class="slide"/>
+        </div>
+    </section>
+
+    <!-- Produk Es Krim -->
+    <section class="products">
+        <h2>Es Krim Favorit</h2>
+        <div class="product-list">
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1590080875630-0e0d2a0b46f3?ixlib=rb-4.0.4&auto=format&fit=crop&w=400&q=80" alt="Strawberry Ice Cream"/>
+                <h3>Strawberry Bliss</h3>
+                <p>Rp 25.000</p>
+                <button class="addToCart" data-name="Strawberry Bliss" data-price="25000">Tambah ke Keranjang</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1607647973394-9f9136b7f8b8?ixlib=rb-4.0.4&auto=format&fit=crop&w=400&q=80" alt="Chocolate Ice Cream"/>
+                <h3>Choco Delight</h3>
+                <p>Rp 30.000</p>
+                <button class="addToCart" data-name="Choco Delight" data-price="30000">Tambah ke Keranjang</button>
+            </div>
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1610920004390-0276f9b8f6b2?ixlib=rb-4.0.4&auto=format&fit=crop&w=400&q=80" alt="Vanilla Ice Cream"/>
+                <h3>Vanilla Dream</h3>
+                <p>Rp 20.000</p>
+                <button class="addToCart" data-name="Vanilla Dream" data-price="20000">Tambah ke Keranjang</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keranjang Belanja -->
+    <div id="cart" class="cart-hidden">
+        <h2>Keranjang Belanja</h2>
+        <ul id="cartItems"></ul>
+        <p>Total: Rp <span id="totalPrice">0</span></p>
+        <button id="checkoutBtn">Checkout</button>
+        <button id="closeCart">Tutup</button>
+    </div>
+
+    <!-- Checkout Form -->
+    <div id="checkoutForm" class="checkout-hidden">
+        <h2>Form Checkout</h2>
+        <form id="formCheckout">
+            <label>Nama:</label>
+            <input type="text" required />
+            <label>Alamat:</label>
+            <textarea required></textarea>
+            <button type="submit">Bayar</button>
+        </form>
+        <button id="cancelCheckout">Batal</button>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
